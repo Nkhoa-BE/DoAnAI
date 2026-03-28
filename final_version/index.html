@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Tư Vấn Tâm Lý</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>TƯ VẤN TÂM LÝ HỌC</h1>
+            <p>Hỗ trợ tư vấn và phân tích tâm lý cá nhân</p> 
+            <div class="status-indicator">
+                <div class="status-dot"></div>
+                <span>Trực tuyến</span>
+            </div>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message">
+                <h2>Xin chào! Tôi có thể giúp gì cho bạn?</h2>
+                <p>Hãy mô tả triệu chứng hoặc tình trạng tâm lý mà bạn đang gặp phải.</p>
+                <div class="quick-actions">
+                    <button class="quick-action" onclick="sendQuickMessage('Tôi cảm thấy buồn và mệt mỏi')">Buồn và mệt mỏi</button>
+                    <button class="quick-action" onclick="sendQuickMessage('Tôi hay lo lắng và khó ngủ')">Lo lắng, khó ngủ</button>
+                    <button class="quick-action" onclick="sendQuickMessage('Tôi cảm thấy căng thẳng')">Căng thẳng</button>
+                    <button class="quick-action" onclick="sendQuickMessage('Tôi mất tập trung')">Mất tập trung</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="chat-input-container">
+            <textarea class="chat-input" id="chatInput" placeholder="Nhập triệu chứng của bạn..." rows="1"></textarea>
+            <button class="send-button" id="sendButton" onclick="sendMessage()">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22,2 15,22 11,13 2,9"></polygon>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        let psychologyRules = [];
+        let chatHistory = [];
+        let isDataLoaded = false;
+
+        // Load JSON data when page loads
+        async function loadPsychologyData() {
+            try {
+                const response = await fetch('output.json');
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                psychologyRules = await response.json();
+                
+                // Validate data
+                if (!Array.isArray(psychologyRules) || psychologyRules.length === 0) {
+                    throw new Error('Dữ liệu JSON không hợp lệ hoặc trống');
+                }
+
+                isDataLoaded = true;
+                initializeChat();
+                console.log(`Đã tải ${psychologyRules.length} quy tắc tâm lý từ JSON`);
+                
+            } catch (error) {
+                console.error('Lỗi khi tải dữ liệu JSON:', error);
+                showError(`Không thể tải dữ liệu: ${error.message}`);
+            }
+        }
+
+        // Fuzzy matching functions
+        function calculateSimilarity(str1, str2) {
+            const longer = str1.length > str2.length ? str1 : str2;
+            const shorter = str1.length > str2.length ? str2 : str1;
+            if (longer.length === 0) return 1.0;
+            const distance = levenshteinDistance(longer, shorter);
+            return (longer.length - distance) / longer.length;
+        }
+
+        function levenshteinDistance(str1, str2) {
+            const matrix = [];
+            for (let i = 0; i <= str2.length; i++) {
+                matrix[i] = [i];
+            }
+            for (let j = 0; j <= str1.length; j++) {
+                matrix[0][j] = j;
+            }
+            for (let i = 1; i <= str2.length; i++) {
+                for (let j = 1; j <= str1.length; j++) {
+                    if (str2.charAt(i - 1) === str1.charAt(j - 1)) {
+                        matrix[i][j] = matrix[i - 1][j - 1];
+                    } else {
+                        matrix[i][j] = Math.min(
+                            matrix[i - 1][j - 1] + 1,
+                            matrix[i][j - 1] + 1,
+                            matrix[i - 1][j] + 1
+                        );
+                    }
+                }
+            }
+            return matrix[str2.length][str1.length];
+        }
+
+        function extractSymptoms(userInput) {
+            const input = userInput.toLowerCase().trim();
+            const symptoms = [];
+            const knownSymptoms = new Set();
+            
+            psychologyRules.forEach(rule => {
+                const condition = rule.condition.toLowerCase();
+                const parts = condition.split(/\s+(?:and|or)\s+/);
+                parts.forEach(part => {
+                    knownSymptoms.add(part.trim());
+                });
+            });
+
+            knownSymptoms.forEach(symptom => {
+                if (input.includes(symptom) || calculateSimilarity(input, symptom) > 0.6) {
+                    symptoms.push(symptom);
+                }
+            });
+
+            if (symptoms.length === 0) {
+                const commonSymptoms = ['buồn', 'mệt', 'lo lắng', 'căng thẳng', 'khó ngủ', 'sợ', 'chán nản', 'tự ti'];
+                commonSymptoms.forEach(symptom => {
+                    if (input.includes(symptom)) {
+                        symptoms.push(symptom);
+                    }
+                });
+            }
+
+            return symptoms.length > 0 ? symptoms : ['căng thẳng'];
+        }
+
+        function forwardChaining(symptoms) {
+            let bestMatch = null;
+            let bestScore = 0;
+
+            psychologyRules.forEach(rule => {
+                const condition = rule.condition.toLowerCase();
+                let score = 0;
+
+                if (condition.includes(' and ')) {
+                    const conditions = condition.split(' and ').map(c => c.trim());
+                    let allMatch = true;
+                    conditions.forEach(cond => {
+                        let conditionMatch = false;
+                        symptoms.forEach(symptom => {
+                            if (cond.includes(symptom) || calculateSimilarity(cond, symptom) > 0.7) {
+                                conditionMatch = true;
+                                score += 0.8;
+                            }
+                        });
+                        if (!conditionMatch) allMatch = false;
+                    });
+                    if (allMatch) score += 0.5;
+                } else if (condition.includes(' or ')) {
+                    const conditions = condition.split(' or ').map(c => c.trim());
+                    conditions.forEach(cond => {
+                        symptoms.forEach(symptom => {
+                            if (cond.includes(symptom) || calculateSimilarity(cond, symptom) > 0.7) {
+                                score += 1.0;
+                            }
+                        });
+                    });
+                } else {
+                    symptoms.forEach(symptom => {
+                        if (condition.includes(symptom) || calculateSimilarity(condition, symptom) > 0.7) {
+                            score += 1.0;
+                        }
+                    });
+                }
+
+                if (score > bestScore) {
+                    bestScore = score;
+                    bestMatch = rule;
+                }
+            });
+
+            return bestMatch;
+        }
+
+        function generateAdvice(symptoms, rule) {
+            if (!rule) {
+                return `Tôi hiểu bạn đang trải qua ${symptoms.join(', ')}. Dựa trên tình trạng này, tôi khuyên bạn nên nghỉ ngơi đúng cách, duy trì lối sống lành mạnh và tìm kiếm sự hỗ trợ từ người thân. Nếu tình trạng kéo dài, hãy tham khảo ý kiến chuyên gia tâm lý.`;
+            }
+
+            const advice = rule.advice;
+            const conclusion = rule.conclusion;
+            const emergencyKeywords = ["khẩn cấp", "ngay lập tức", "liên hệ ngay", "gọi đến", "1900", "hotline"];
+            
+            if (emergencyKeywords.some(keyword => advice.toLowerCase().includes(keyword))) {
+                return `Tôi hiểu bạn đang gặp khó khăn nghiêm trọng. ${advice}`;
+            }
+
+            const templates = [
+                `Tôi hiểu bạn đang trải qua ${symptoms.join(', ')}. Dựa trên ${conclusion.toLowerCase()}, tôi khuyên bạn ${advice.toLowerCase()}. Hãy kiên nhẫn với quá trình hồi phục và chăm sóc bản thân.`,
+                `Với tình trạng ${conclusion.toLowerCase()}, việc ${advice.toLowerCase()} sẽ giúp bạn cảm thấy tốt hơn. Những phương pháp này đã được chứng minh hiệu quả và tôi tin bạn sẽ thấy tiến bộ.`,
+                `Dựa trên các triệu chứng ${symptoms.join(', ')}, tôi nhận thấy đây có thể là ${conclusion.toLowerCase()}. ${advice} là những bước đầu tốt để bạn cải thiện tình trạng hiện tại.`
+            ];
+
+            return templates[Math.floor(Math.random() * templates.length)];
+        }
+
+        function processUserMessage(userInput) {
+            const symptoms = extractSymptoms(userInput);
+            const matchedRule = forwardChaining(symptoms);
+            const advice = generateAdvice(symptoms, matchedRule);
+            
+            return {
+                symptoms: symptoms,
+                diagnosis: matchedRule ? matchedRule.conclusion : "Tình trạng tâm lý cần được theo dõi",
+                advice: advice
+            };
+        }
+
+        function addMessage(content, isUser = false, isTyping = false) {
+            const messagesContainer = document.getElementById('chatMessages');
+            const welcomeMessage = messagesContainer.querySelector('.welcome-message');
+            if (welcomeMessage) {
+                welcomeMessage.remove();
+            }
+
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${isUser ? 'user' : 'bot'}`;
+            
+            const avatar = document.createElement('div');
+            avatar.className = 'message-avatar';
+            avatar.textContent = isUser ? 'B' : 'AI';
+            
+            const messageContent = document.createElement('div');
+            messageContent.className = 'message-content';
+            
+            if (isTyping) {
+                messageContent.innerHTML = `
+                    <div class="typing-indicator">
+                        <span>Đang phân tích</span>
+                        <div class="typing-dots">
+                            <div class="typing-dot"></div>
+                            <div class="typing-dot"></div>
+                            <div class="typing-dot"></div>
+                        </div>
+                    </div>
+                `;
+            } else {
+                messageContent.textContent = content;
+            }
+            
+            messageDiv.appendChild(avatar);
+            messageDiv.appendChild(messageContent);
+            messagesContainer.appendChild(messageDiv);
+            
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            
+            return messageDiv;
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const sendButton = document.getElementById('sendButton');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            addMessage(message, true);
+            chatHistory.push({role: 'user', content: message});
+            
+            input.value = '';
+            sendButton.disabled = true;
+            
+            const typingMessage = addMessage('', false, true);
+            
+            setTimeout(() => {
+                const response = processUserMessage(message);
+                typingMessage.remove();
+                addMessage(response.advice, false);
+                chatHistory.push({role: 'assistant', content: response.advice});
+                sendButton.disabled = false;
+            }, 1500 + Math.random() * 1000);
+        }
+
+        function sendQuickMessage(message) {
+            document.getElementById('chatInput').value = message;
+            sendMessage();
+        }
+
+        document.getElementById('chatInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+
+        document.getElementById('chatInput').addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = Math.min(this.scrollHeight, 100) + 'px';
+        });
+        
+            document.addEventListener('DOMContentLoaded', loadPsychologyData);
+
+    </script>
+</body>
+</html>

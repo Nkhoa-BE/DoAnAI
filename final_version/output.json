@@ -1,0 +1,832 @@
+[
+  {
+    "condition":"buồn and mệt ",
+    "conclusion":"Có dấu hiệu trầm cảm nhẹ",
+    "advice":"Hãy nghỉ ngơi, ngủ đủ giấc, và duy trì giao tiếp với người thân"
+  },
+  {
+    "condition":"chán nản and tự ti",
+    "conclusion":"Có dấu hiệu trầm cảm trung bình",
+    "advice":"Hãy thử tham gia các hoạt động yêu thích, chia sẽ với bạn bè hoặc tư vấn viên tâm lý"
+  },
+  {
+    "condition":"tuyệt vọng or tự tử or muốn chết",
+    "conclusion":"Trầm cảm nặng, cần hỗ trợ khẩn cấp",
+    "advice":"Liên hệ ngay với chuyên gia sức khỏe tâm thần hoặc gọi đến 1900 6237 để được hỗ trợ"
+  },
+  {
+    "condition":"stress and khó ngủ",
+    "conclusion":"Dấu hiệu căng thẳng kéo dài",
+    "advice":"Thử tập yoga, thiền, hít thở sâu và tránh xa công việc trong thời gian ngắn"
+  },
+  {
+    "condition":"vô dụng and thất bại",
+    "conclusion":"Tự ti, có xu hướng suy nghĩ tiêu cực",
+    "advice":"Ghi lại điểm mạnh và thành tựu nhỏ để củng cố lại niềm tin"
+  },
+  {
+    "condition":"nổi nóng and không hối lỗi",
+    "conclusion":"Dấu hiệu rối loạn chống đối xã hội",
+    "advice":"Cần tham khảo ý kiến chuyên gia để kiểm soát cảm xúc và hành động"
+  },
+  {
+    "condition":"lừa dối or thao túng",
+    "conclusion":"Hành vi thao túng xã hội, cần lưu ý",
+    "advice":"Nhận thức được hành vi là bước đầu để điều chỉnh, nên trao đổi với nhà trị liệu"
+  },
+  {
+    "condition":"bạo lực and thiếu đồng cảm",
+    "conclusion":"Có dấu hiệu chống đối nghiêm trọng",
+    "advice":"Nên thực hiện liệu pháp hành vi và tập luyện kiểm soát cảm xúc"
+  },
+  {
+    "condition":"tấn công or hủy hoại",
+    "conclusion":"Có hành vi phá hoại nguy hiểm",
+    "advice":"Cần theo dõi sát từ gia đình và can thiệp chuyên sâu bởi bác sĩ tâm thần"
+  },
+  {
+    "condition":"ít giao tiếp and hành vi lặp lại",
+    "conclusion":"Có dấu hiệu nhẹ trong phổ tự kỷ",
+    "advice":"Khuyến khích tương tác xã hội nhẹ nhàng và đều đặn, có thể tham gia trị liệu ngôn ngữ"
+  },
+  {
+    "condition":"tách biệt and không phản ứng",
+    "conclusion":"Tự kỷ nặng, nên can thiệp chuyên sâu",
+    "advice":"Cần đánh giá lâm sàng toàn diện và xây dựng kế hoạch can thiệp cá nhân"
+  },
+  {
+    "condition":"khó hiểu cảm xúc and không tương tác",
+    "conclusion":"Khó khăn trong giao tiếp xã hội",
+    "advice":"Tập luyện qua trò chơi nhóm, trị liệu ngôn ngữ giúp cải thiện kỹ năng xã hội"
+  },
+  {
+    "condition":"ngại tiếp xúc and cứng nhắc",
+    "conclusion":"Có xu hướng tránh né xã hội và thiếu linh hoạt",
+    "advice":"Giới thiệu đến các tình huống thay đổi nhẹ nhàng để tăng sự thích nghi"
+  },
+  {
+    "condition":"hay quên and khó tập trung",
+    "conclusion":"Có dấu hiệu rối loạn chú ý hoặc stress tinh thần",
+    "advice":"Giảm khối lượng công việc, nghỉ ngơi hợp lý, cân nhắc tham khảo chuyên gia nếu kéo dài"
+  },
+  {
+    "condition":"dễ cáu gắt and phản ứng quá mức",
+    "conclusion":"Khó kiểm soát cảm xúc, có thể là biểu hiện của stress",
+    "advice":"Thực hành thiền định, tập thể dục đều đặn, học kỹ năng kiểm soát tức giận"
+  },
+  {
+    "condition":"ám ảnh về sai lầm trong quá khứ",
+    "conclusion":"Có dấu hiệu rối loạn lo âu hoặc mặc cảm",
+    "advice":"Viết nhật ký để xả cảm xúc, tập trung vào hiện tại, học cách tha thứ cho bản thân"
+  },
+  {
+    "condition":"ngủ quá nhiều or ngủ quá ít",
+    "conclusion":"Rối loạn giấc ngủ, biểu hiện phổ biến của stress\/trầm cảm",
+    "advice":"Thiết lập lịch ngủ ổn định, tránh thiết bị điện tử trước khi ngủ, cần thiết nên đi khám"
+  },
+  {
+    "condition":"cảm thấy bị theo dõi or nghi ngờ người khác",
+    "conclusion":"Dấu hiệu rối loạn hoang tưởng nhẹ",
+    "advice":"Ghi lại các cảm giác này để theo dõi, nên gặp chuyên gia tâm lý để được chẩn đoán rõ ràng"
+  },
+  {
+    "condition":"đau đầu thường xuyên",
+    "conclusion":"Có thể do căng thẳng hoặc các vấn đề sức khỏe khác",
+    "advice":"Theo dõi tần suất và mức độ đau, tránh ánh sáng mạnh, và cần khám chuyên khoa nếu kéo dài"
+  },
+  {
+    "condition":"cô đơn and xa lánh xã hội",
+    "conclusion":"Có dấu hiệu trầm cảm hoặc rối loạn tâm lý",
+    "advice":"Tham gia các hoạt động cộng đồng, duy trì liên lạc với bạn bè, và tìm kiếm hỗ trợ tâm lý nếu cần"
+  },
+  {
+    "condition":"thường xuyên cảm thấy lo lắng không rõ lý do",
+    "conclusion":"Dấu hiệu rối loạn lo âu toàn thể",
+    "advice":"Thực hành hít thở sâu, ghi lại các lo lắng, tham khảo bác sĩ nếu kéo dài hơn 2 tuần"
+  },
+  {
+    "condition":"thay đổi tâm trạng bất thường",
+    "conclusion":"Dấu hiệu rối loạn lưỡng cực hoặc cảm xúc không ổn định",
+    "advice":"Theo dõi nhật ký cảm xúc hằng ngày, đến bác sĩ chuyên khoa để được đánh giá chuyên sâu"
+  },
+  {
+    "condition":"cười một mình or có ảo giác",
+    "conclusion":"Dấu hiệu rối loạn tâm thần, cần chẩn đoán",
+    "advice":"Nên được khám chuyên khoa tâm thần càng sớm càng tốt"
+  },
+  {
+    "condition":"cảm thấy bị bỏ rơi and sợ cô đơn quá mức",
+    "conclusion":"Dấu hiệu bất an trong quan hệ cá nhân",
+    "advice":"Làm việc với chuyên viên tâm lý để phát triển lòng tin và khả năng tự lập"
+  },
+  {
+    "condition":"hay tự làm đau bản thân",
+    "conclusion":"Dấu hiệu trầm cảm nặng hoặc tổn thương cảm xúc sâu",
+    "advice":"Cần sự can thiệp chuyên sâu và hỗ trợ khẩn cấp từ người thân và chuyên viên tâm lý"
+  },
+  {
+    "condition":"hoảng loạn or tim đập nhanh or toát mồ hôi không rõ nguyên nhân",
+    "conclusion":"Dấu hiệu cơn hoảng loạn",
+    "advice":"Tập thở sâu, giảm kích thích, nếu tái diễn nên đi khám để điều trị sớm"
+  },
+  {
+    "condition":"hay khóc and cảm xúc bất ổn",
+    "conclusion":"Có dấu hiệu rối loạn cảm xúc hoặc trầm cảm",
+    "advice":"Viết nhật ký cảm xúc, tìm người bạn tin tưởng để chia sẻ, và cân nhắc tham vấn tâm lý"
+  },
+  {
+    "condition":"tê liệt cảm xúc and thờ ơ",
+    "conclusion":"Có dấu hiệu trầm cảm nặng hoặc kiệt sức tinh thần",
+    "advice":"Duy trì thói quen hàng ngày cơ bản, tìm kiếm hỗ trợ y tế, và tham gia các hoạt động nhẹ nhàng"
+  },
+  {
+    "condition":"nhạy cảm quá mức and dễ bị tổn thương",
+    "conclusion":"Có dấu hiệu rối loạn cảm xúc hoặc stress",
+    "advice":"Học cách thiết lập ranh giới cá nhân, thực hành kỹ thuật tự chăm sóc, và tăng cường sức mạnh tinh thần"
+  },
+  {
+    "condition":"mất ngủ and suy nghĩ liên tục vào ban đêm",
+    "conclusion":"Dấu hiệu rối loạn lo âu hoặc stress kéo dài",
+    "advice":"Giới hạn dùng thiết bị trước khi ngủ, thử các kỹ thuật thư giãn như yoga hoặc liệu pháp hành vi"
+  },
+  {
+    "condition":"cảm thấy trống rỗng and không mục tiêu sống",
+    "conclusion":"Trầm cảm mức độ cao, có thể kèm theo cảm giác vô nghĩa",
+    "advice":"Tham gia hoạt động nhóm, xây dựng mục tiêu nhỏ mỗi ngày, gặp chuyên gia tâm lý nếu kéo dài"
+  },
+  {
+    "condition":"mệt mỏi kéo dài and mất động lực",
+    "conclusion":"Có dấu hiệu trầm cảm tiềm ẩn hoặc kiệt sức tâm lý",
+    "advice":"Nghỉ ngơi hợp lý, tìm lại sở thích cũ, tâm sự với người thân hoặc chuyên gia để khơi lại năng lượng"
+  },
+  {
+    "condition":"lo âu and tim đập nhanh",
+    "conclusion":"Cơn lo âu cấp tính",
+    "advice":"Hít thở sâu, tập thư giãn, tránh caffeine và theo dõi nếu lặp lại thường xuyên"
+  },
+  {
+    "condition":"sợ giao tiếp or ngại tiếp xúc",
+    "conclusion":"Có dấu hiệu rối loạn lo âu xã hội",
+    "advice":"Bắt đầu với các tương tác nhỏ, kết hợp trị liệu hành vi"
+  },
+  {
+    "condition":"vui quá mức or cáu gắt bất thường",
+    "conclusion":"Giai đoạn hưng cảm nhẹ",
+    "advice":"Theo dõi tâm trạng hằng ngày, tránh kích thích mạnh"
+  },
+  {
+    "condition":"gặp ác mộng and hồi tưởng về sự kiện",
+    "conclusion":"Dấu hiệu rối loạn căng thẳng sang chấn",
+    "advice":"Gặp chuyên gia trị liệu sang chấn, tránh kích hoạt ký ức"
+  },
+  {
+    "condition":"nói chuyện không mạch lạc and mất tập trung",
+    "conclusion":"Triệu chứng rối loạn tư duy",
+    "advice":"Đảm bảo dùng thuốc đều đặn, có người thân theo sát"
+  },
+  {
+    "condition":"khó tập trung and dễ bị xao nhãng",
+    "conclusion":"Dấu hiệu rối loạn phát triển thần kinh",
+    "advice":"Thiết lập lịch sinh hoạt rõ ràng, kết hợp rèn kỹ năng chú ý"
+  },
+  {
+    "condition":"lo lắng quá mức and không kiểm soát được",
+    "conclusion":"Có dấu hiệu rối loạn lo âu tổng quát",
+    "advice":"Thực hành kỹ thuật thở sâu, học mindfulness, và tìm kiếm liệu pháp nhận thức hành vi"
+  },
+  {
+    "condition":"đau tim and khó thở khi căng thẳng",
+    "conclusion":"Có dấu hiệu rối loạn hoảng loạn.",
+    "advice":"Học kỹ thuật thư giãn cơ bắp, tránh caffeine, và mang theo thuốc an thần nếu bác sĩ kê đơn"
+  },
+  {
+    "condition":"sợ một vật thể cụ thể",
+    "conclusion":"Có dấu hiệu rối loạn phobia đặc hiệu",
+    "advice":"Áp dụng liệu pháp phơi nhiễm dần dần, học kỹ thuật thư giãn, và tìm hiểu nguyên nhân gốc rễ"
+  },
+  {
+    "condition":"giật mình and cảnh giác thái quá",
+    "conclusion":"Có dấu hiệu rối loạn stress cấp tính",
+    "advice":"Tạo môi trường an toàn, học kỹ thuật thư giãn, và tránh các yếu tố kích thích"
+  },
+  {
+    "condition":"vi phạm quy tắc and không cảm thấy tội lỗi",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách chống đối xã hội",
+    "advice":"Tham gia liệu pháp hành vi, học kỹ năng empathy, và cần giám sát chặt chẽ"
+  },
+  {
+    "condition":"nổi loạn and chống đối thẩm quyền",
+    "conclusion":"Có dấu hiệu rối loạn hành vi ở trẻ em\/thanh thiếu niên",
+    "advice":"Thiết lập ranh giới rõ ràng, tăng cường kỹ năng xã hội, và tham gia liệu pháp gia đình"
+  },
+  {
+    "condition":"khó tập trung and dễ bị phân tâm trong học tập\/làm việc",
+    "conclusion":"Có dấu hiệu rối loạn tăng động giảm chú ý ",
+    "advice":"Thiết lập kế hoạch chi tiết, giảm yếu tố gây xao nhãng, nên đánh giá chuyên môn"
+  },
+  {
+    "condition":"lo lắng về sức khỏe liên tục",
+    "conclusion":"Có dấu hiệu rối loạn lo âu sức khỏe (hypochondriasis)",
+    "advice":"Hạn chế tra cứu thông tin y tế online, lên lịch khám định kỳ với bác sĩ, và thực hành kỹ thuật chuyển hướng suy nghĩ"
+  },
+  {
+    "condition":"sợ rời khỏi nhà và nơi an toàn",
+    "conclusion":"Có dấu hiệu rối loạn sợ không gian mở (agoraphobia)",
+    "advice":"Thực hành đi ra ngoài từng bước nhỏ, mang theo người đồng hành, và học kỹ thuật thư giãn khi ra ngoài"
+  },
+  {
+    "condition":"rối loạn tâm thần ngắn hạn",
+    "conclusion":"Có dấu hiệu rối loạn tâm thần cấp tính",
+    "advice":"Cần can thiệp y tế khẩn cấp, loại bỏ yếu tố kích thích, và theo dõi chặt chẽ"
+  },
+  {
+    "condition":"bị người khác kiểm soát and không còn tự chủ",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách phụ thuộc",
+    "advice":"Xây dựng sự độc lập qua mục tiêu nhỏ, học kỹ năng ra quyết định"
+  },
+  {
+    "condition":"cảm giác bản thân không tồn tại or như đang đứng ngoài cơ thể",
+    "conclusion":"Có dấu hiệu rối loạn phân ly",
+    "advice":"Thực hành kết nối lại với cơ thể qua thiền, yoga, nên gặp nhà trị liệu"
+  },
+  {
+    "condition":"thích làm đau bản thân and cảm thấy nhẹ nhõm sau đó",
+    "conclusion":"Có dấu hiệu rối loạn rối loạn điều tiết cảm xúc",
+    "advice":"Ghi chép cảm xúc thay vì hành động, học cách thay thế hành vi gây hại"
+  },
+  {
+    "condition":"hay nghi ngờ mọi người or luôn nghĩ người khác chống lại mình",
+    "conclusion":"Có dấu hiệu rối loạn hoang tưởng nhẹ",
+    "advice":"Tránh suy đoán cảm xúc người khác, nên theo dõi và gặp bác sĩ nếu kéo dài"
+  },
+  {
+    "condition":"cười khó hiểu or biểu hiện cảm xúc không phù hợp hoàn cảnh",
+    "conclusion":"Có dấu hiệu rối loạn biểu hiện cảm xúc",
+    "advice":"Ghi lại phản ứng của mình sau mỗi tình huống, tập phản hồi có chủ đích"
+  },
+  {
+    "condition":"thường xuyên nói chuyện 1 mình and không nhận ra xung quanh",
+    "conclusion":"Có dấu hiệu rối loạn tư duy hoang tưởng",
+    "advice":"Tránh ở một mình quá lâu, nên đến bác sĩ tâm thần để chẩn đoán rõ"
+  },
+  {
+    "condition":"thích cô lập and từ chối mọi mối quan hệ xã hội",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách tránh né",
+    "advice":"Dần tiếp xúc xã hội trong môi trường an toàn, cần sự hỗ trợ trị liệu tâm lý"
+  },
+  {
+    "condition":"cảm thấy bản thân rất vĩ đại or đặc biệt hơn người khác",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách ái kỷ (narcissistic)",
+    "advice":"Nhận thức lại vai trò của mình trong tập thể, học cách lắng nghe và phản hồi"
+  },
+  {
+    "condition":"có hành vi nguy hiểm or thách thức pháp luật",
+    "conclusion":"Có dấu hiệu rối loạn hành vi chống đối xã hội",
+    "advice":"Cần can thiệp tâm lý hành vi, xây dựng hệ thống kỷ luật rõ ràng và nhất quán"
+  },
+  {
+    "condition":"thích nhốt mình trong phòng and tránh mọi tương tác",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách tránh né",
+    "advice":"Tập tiếp xúc dần với môi trường xã hội, kết hợp trị liệu cá nhân"
+  },
+  {
+    "condition":"ám ảnh với hoàn hảo and bị căng thẳng ",
+    "conclusion":"Có dấu hiệu rối loạn ám ảnh cưỡng chế (OCD)",
+    "advice":"Học cách chấp nhận sự không hoàn hảo, kết hợp liệu pháp hành vi nhận thức"
+  },
+  {
+    "condition":"nói lặp lại or nhại lại lời người khác",
+    "conclusion":"Có dấu hiệu rối loạn phổ tự kỷ",
+    "advice":"Cần đánh giá lâm sàng chuyên sâu, can thiệp ngôn ngữ và kỹ năng xã hội"
+  },
+  {
+    "condition":"cảm thấy chán sống or tự hỏi “nếu mình biến mất thì sao?”",
+    "conclusion":"Có dấu hiệu trầm cảm mức độ trung bình",
+    "advice":"Gặp chuyên viên tư vấn, duy trì kết nối xã hội, tránh ở một mình lâu"
+  },
+  {
+    "condition":"ăn uống bất thường and tập thể dục quá mức để giảm cân",
+    "conclusion":"Có dấu hiệu rối loạn ăn uống do hình thể",
+    "advice":"Theo dõi hành vi liên quan đến ăn và tập luyện, trị liệu nhận thức hành vi"
+  },
+  {
+    "condition":"luôn cần người khác khen ngợi or xác nhận giá trị bản thân",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách ái kỷ",
+    "advice":"Học cách tự đánh giá bản thân, rèn luyện sự đồng cảm và khiêm tốn"
+  },
+  {
+    "condition":"không cảm thấy hối hận khi làm tổn thương người khác",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách phản xã hội",
+    "advice":"Can thiệp tâm lý sâu, cần môi trường kiểm soát chặt để điều chỉnh hành vi"
+  },
+  {
+    "condition":"hay quên việc quan trọng and mất phương hướng thường xuyên",
+    "conclusion":"Có dấu hiệu suy giảm nhận thức nhẹ (MCI)",
+    "advice":"Lên kế hoạch chi tiết hằng ngày, tập luyện trí nhớ và theo dõi lâm sàng"
+  },
+  {
+    "condition":"không có cảm xúc and thấy mọi thứ vô nghĩa",
+    "conclusion":"Có dấu hiệu trầm cảm nặng",
+    "advice":"Cần điều trị chuyên sâu, không nên tự vượt qua, liên hệ bác sĩ tâm thần sớm"
+  },
+  {
+    "condition":"tránh ánh mắt người khác and run rẩy khi bị gọi tên",
+    "conclusion":"Có dấu hiệu rối loạn lo âu xã hội nặng",
+    "advice":"Bắt đầu với giao tiếp nhỏ, kết hợp trị liệu hành vi nhận thức (CBT)"
+  },
+  {
+    "condition":"lo sợ bị hại and kiểm tra cửa nhiều lần trước khi ngủ",
+    "conclusion":"Có dấu hiệu rối loạn hoang tưởng nhẹ",
+    "advice":"Ghi chép hành vi, học cách kiểm tra thực tế, nên được đánh giá chuyên môn"
+  },
+  {
+    "condition":"không nhớ bản thân là ai or không nhớ mình đang ở đâu",
+    "conclusion":"Có dấu hiệu rối loạn phân ly danh tính",
+    "advice":"Trị liệu tâm lý chuyên sâu để phục hồi danh tính và điều hòa cảm xúc"
+  },
+  {
+    "condition":"hay đi lang thang or có hành vi không mục đích rõ ràng",
+    "conclusion":"Có dấu hiệu rối loạn tâm thần cấp tính",
+    "advice":"Cần giám sát y tế khẩn cấp, không để người bệnh ở một mình"
+  },
+  {
+    "condition":"ăn uống không kiểm soát and cảm thấy tội lỗi mỗi lần ăn",
+    "conclusion":"Có dấu hiệu binge eating disorder (rối loạn ăn vô độ)",
+    "advice":"Ghi nhật ký ăn uống, luyện kỹ năng kiểm soát cơn thèm, tham khảo chuyên gia"
+  },
+  {
+    "condition":"nói nhảm or trả lời lạc đề khi được hỏi",
+    "conclusion":"Có dấu hiệu rối loạn tư duy phân liệt",
+    "advice":"Gặp bác sĩ tâm thần để đánh giá, theo dõi và điều trị thuốc nếu cần thiết"
+  },
+  {
+    "condition":"cười hoặc khóc bất ngờ không rõ lý do",
+    "conclusion":"Có dấu hiệu rối loạn cảm xúc không ổn định",
+    "advice":"Tập kiểm soát phản ứng qua trị liệu hành vi, học kỹ thuật ổn định cảm xúc"
+  },
+  {
+    "condition":"thay đổi tính cách rõ rệt and mất hứng thú với mọi mối quan hệ",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách ranh giới (BPD)",
+    "advice":"Cần can thiệp trị liệu tâm lý dài hạn, tập trung xây dựng giá trị bản thân"
+  },
+  {
+    "condition":"luôn cảm thấy bị phán xét and không dám chia sẻ cảm xúc",
+    "conclusion":"Có dấu hiệu rối loạn lo âu xã hội",
+    "advice":"Thực hành giao tiếp từng bước nhỏ, tìm môi trường an toàn để mở lòng"
+  },
+  {
+    "condition":"có hành vi nguy hiểm cho bản thân and thấy đó là cách giải thoát",
+    "conclusion":"Có dấu hiệu ý tưởng tự tử do trầm cảm",
+    "advice":"Gọi hỗ trợ khẩn cấp, không nên ở một mình, cần can thiệp chuyên sâu"
+  },
+  {
+    "condition":"cảm thấy bị xa lánh or không thuộc về bất kỳ đâu",
+    "conclusion":"Có dấu hiệu rối loạn cảm giác gắn kết xã hội",
+    "advice":"Tạo lại kết nối qua nhóm hỗ trợ, chia sẻ với người thân đáng tin"
+  },
+  {
+    "condition":"nói chuyện nhanh or nhảy chủ đề liên tục",
+    "conclusion":"Có dấu hiệu hưng cảm nhẹ (trong rối loạn lưỡng cực)",
+    "advice":"Theo dõi năng lượng, ngủ đủ, tránh chất kích thích"
+  },
+  {
+    "condition":"sợ bị nhiễm bệnh and rửa tay liên tục nhiều lần\/ngày",
+    "conclusion":"Có dấu hiệu OCD dạng sợ vi khuẩn",
+    "advice":"Tiếp xúc dần với tác nhân gây lo âu, thực hành kiểm soát cưỡng chế"
+  },
+  {
+    "condition":"thường xuyên kiểm tra thiết bị or tin nhắn ",
+    "conclusion":"Có dấu hiệu lo âu do công nghệ (FOMO)",
+    "advice":"Giới hạn thời gian dùng thiết bị, tắt thông báo, dành thời gian cho hoạt động thật"
+  },
+  {
+    "condition":"cảm thấy không ai hiểu mình and không thể tin ai",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách hoang tưởng",
+    "advice":"Ghi nhận lại các tình huống thực tế, kiểm tra lại suy nghĩ cùng chuyên gia"
+  },
+  {
+    "condition":"hành động quá mức để được chú ý and sợ bị bỏ quên",
+    "conclusion":"Có dấu hiệu rối loạn nhân cách ranh giới (BPD)",
+    "advice":"Tập điều tiết cảm xúc qua trị liệu DBT (liệu pháp biện chứng hành vi)"
+  },
+  {
+    "condition":"tự gây thương tích nhỏ khi cảm thấy căng thẳng or thất vọng",
+    "conclusion":"Có dấu hiệu rối loạn điều tiết cảm xúc",
+    "advice":"Học cách thay thế hành vi bằng hoạt động an toàn (như bóp bóng, viết nhật ký)"
+  },
+  {
+    "condition":"hay mơ tưởng mình là người nổi tiếng or quyền lực lớn",
+    "conclusion":"Có dấu hiệu rối loạn hoang tưởng vĩ cuồng",
+    "advice":"Thực hành đánh giá lại thực tế với chuyên gia tâm thần"
+  },
+  {
+    "condition":"hay lặp lại hành vi bất thường như rung chân or nhịp tay liên tục",
+    "conclusion":"Có dấu hiệu rối loạn lo âu vận động",
+    "advice":"Rèn kỹ thuật thư giãn cơ thể, nhận biết khi hành vi xuất hiện và ngắt quãng"
+  },
+  {
+    "condition":"mất niềm tin hoàn toàn vào gia đình and bạn bè",
+    "conclusion":"Có dấu hiệu rối loạn lòng tin (thường sau sang chấn)",
+    "advice":"Làm việc từ từ với chuyên gia để tái thiết lập lòng tin"
+  },
+  {
+    "condition":"phản ứng quá mức với các tình huống nhỏ or mâu thuẫn nhẹ",
+    "conclusion":"Có dấu hiệu rối loạn điều tiết phản ứng cảm xúc",
+    "advice":"Ghi nhận lại các tình huống, học cách điều chỉnh từ phản xạ thành phản hồi"
+  },
+  {
+    "condition":"luôn tìm kiếm sự xác nhận từ người khác and sợ bị từ chối",
+    "conclusion":"Có dấu hiệu rối loạn phụ thuộc cảm xúc",
+    "advice":"Phát triển lòng tin nội tại và khả năng quyết định độc lập"
+  },
+  {
+    "condition":"sợ bị bỏ rơi and kiểm soát người khác quá mức",
+    "conclusion":"Có dấu hiệu rối loạn gắn bó không an toàn",
+    "advice":"Cần học cách điều tiết cảm xúc trong mối quan hệ, nên trị liệu cặp đôi"
+  },
+  {
+    "condition":"thường xuyên thấy hình ảnh hoặc âm thanh không ai khác thấy",
+    "conclusion":"Có dấu hiệu ảo giác thị giác hoặc thính giác – dấu hiệu tâm thần",
+    "advice":"Cần được chẩn đoán và điều trị sớm bởi bác sĩ tâm thần"
+  },
+  {
+    "condition":"thường xuyên tưởng tượng viễn cảnh tiêu cực and không thể ngừng lại",
+    "conclusion":"Có dấu hiệu rối loạn suy nghĩ ám ảnh",
+    "advice":"Thực hành tránh phản ứng với suy nghĩ, ghi ra giấy và đánh giá thực tế"
+  },
+  {
+    "condition":"hay nói chuyện với vật vô tri or hình dung ai đó đang nghe mình",
+    "conclusion":"Có dấu hiệu rối loạn tâm thần nhẹ",
+    "advice":"Cần được theo dõi lâm sàng nếu hành vi này xuất hiện thường xuyên"
+  },
+  {
+    "condition":"dễ bị kích động khi thay đổi kế hoạch and mất kiểm soát cảm xúc",
+    "conclusion":"Có dấu hiệu rối loạn phản ứng với thay đổi",
+    "advice":"Thử linh hoạt trong lịch trình, trị liệu hành vi nhận thức"
+  },
+  {
+    "condition":"dễ nổi giận với tiếng động nhỏ and cảm thấy bị kích thích liên tục",
+    "conclusion":"Có dấu hiệu quá tải cảm giác",
+    "advice":"Nghỉ ở nơi yên tĩnh, sử dụng tai nghe chống ồn, giảm thời gian màn hình"
+  },
+  {
+    "condition":"thích sống trong thế giới tưởng tượng and tách biệt thực tế",
+    "conclusion":"Có dấu hiệu rối loạn phân ly kiểu mộng tưởng",
+    "advice":"Thực hành hiện diện (mindfulness), hạn chế chìm đắm trong nội tâm quá mức"
+  },
+  {
+    "condition":"hay nghi ngờ and mất niềm tin",
+    "conclusion":"\tCó dấu hiệu hoang tưởng nhẹ hoặc rối loạn nhân cách dạng hoang tưởng",
+    "advice":"Cần được đánh giá tâm lý chuyên sâu và theo dõi hành vi lâu dài"
+  },
+  {
+    "condition":"né tránh trách nhiệm or mất hứng thú kéo dài",
+    "conclusion":"Có dấu hiệu của hội chứng trầm cảm ẩn",
+    "advice":"Khuyến khích tiếp cận trị liệu nhận thức – hành vi để khơi lại động lực sống"
+  },
+  {
+    "condition":"hoảng sợ bất ngờ or đau tức ngực khi không rõ nguyên nhân",
+    "conclusion":"Dấu hiệu rối loạn hoảng sợ",
+    "advice":"Cần đánh giá y tế và tham gia trị liệu hành vi nhận thức"
+  },
+  {
+    "condition":"kiểm tra đồ đạc nhiều lần or không yên tâm dù đã chắc chắn",
+    "conclusion":"Dấu hiệu rối loạn ám ảnh cưỡng chế (OCD)",
+    "advice":"Trị liệu hành vi và nhận thức giúp kiểm soát suy nghĩ lặp lại"
+  },
+  {
+    "condition":"hay mơ mộng and khó phân biệt thật – ảo",
+    "conclusion":"Có xu hướng trốn tránh thực tại",
+    "advice":"Nên được hỗ trợ cân bằng giữa cảm xúc và suy nghĩ hiện thực"
+  },
+  {
+    "condition":"nghiện điện thoại and không thể rời mạng xã hội",
+    "conclusion":"Dấu hiệu rối loạn hành vi phụ thuộc công nghệ",
+    "advice":"Giới hạn thời gian sử dụng và tạo lối sống lành mạnh thay thế"
+  },
+  {
+    "condition":"dễ khóc and hay cảm thấy bị xúc phạm",
+    "conclusion":"Có dấu hiệu nhạy cảm cảm xúc quá mức",
+    "advice":"Học cách thiết lập ranh giới cảm xúc và tăng cường khả năng phục hồi tâm lý"
+  },
+  {
+    "condition":"làm việc quá sức or không thể nghỉ ngơi",
+    "conclusion":"Dấu hiệu kiệt sức tinh thần",
+    "advice":"Nên cân bằng lại lối sống và ưu tiên chăm sóc bản thân"
+  },
+  {
+    "condition":"không ăn uống đúng giờ or ăn quá nhiều khi căng thẳng",
+    "conclusion":"Có thể liên quan đến rối loạn ăn uống cảm xúc",
+    "advice":"Tư vấn chuyên gia dinh dưỡng và tâm lý để điều chỉnh hành vi"
+  },
+  {
+    "condition":"than vãn liên tục and bi quan về tương lai",
+    "conclusion":"Dấu hiệu suy nghĩ tiêu cực mãn tính",
+    "advice":"Tham gia liệu pháp nhận thức tích cực để thay đổi góc nhìn sống"
+  },
+  {
+    "condition":"cư xử thô lỗ or thiếu cảm thông mà không lý do rõ ràng",
+    "conclusion":"Dấu hiệu thiếu điều tiết hành vi xã hội",
+    "advice":"Cần làm việc với chuyên gia về EQ và huấn luyện xã hội tích cực"
+  },
+  {
+    "condition":"hay tìm kiếm sự công nhận or cần người khác xác nhận liên tục",
+    "conclusion":"Có xu hướng phụ thuộc cảm xúc",
+    "advice":"Hướng dẫn phát triển nội lực và tự đánh giá giá trị cá nhân"
+  },
+  {
+    "condition":"lên cơn hoảng loạn dữ dội and mất kiểm soát hành vi",
+    "conclusion":"Rối loạn hoảng loạn cấp tính",
+    "advice":"Can thiệp y tế kịp thời và trị liệu nhận thức hành vi chuyên biệt"
+  },
+  {
+    "condition":"hành vi ăn uống cực đoan or nôn sau khi ăn",
+    "conclusion":"Dấu hiệu rối loạn ăn uống nghiêm trọng (bulimia\/anorexia)",
+    "advice":"Cần phối hợp điều trị giữa bác sĩ dinh dưỡng và tâm lý chuyên khoa"
+  },
+  {
+    "condition":"hành vi lập dị and không có mối quan hệ xã hội",
+    "conclusion":"Dấu hiệu rối loạn nhân cách phân liệt",
+    "advice":"Trị liệu hành vi – nhận thức lâu dài để hỗ trợ hòa nhập xã hội"
+  },
+  {
+    "condition":"hoang tưởng bản thân là người đặc biệt or có quyền lực siêu nhiên",
+    "conclusion":"Dấu hiệu rối loạn nhân cách ái kỷ cấp độ bệnh lý",
+    "advice":"Cần trị liệu nhận thức để khôi phục tính thực tế và sự đồng cảm"
+  },
+  {
+    "condition":"có hành vi tự nói chuyện or nghe mệnh lệnh từ người vô hình",
+    "conclusion":"Dấu hiệu hoang tưởng ra lệnh – loạn thần cấp tính",
+    "advice":"Phải được đưa đến cơ sở y tế tâm thần để điều trị khẩn cấp"
+  },
+  {
+    "condition":"có hành vi tấn công bất ngờ or làm hại người thân",
+    "conclusion":"Nguy cơ rối loạn hoang tưởng công kích",
+    "advice":"Phải được quản lý trong môi trường kiểm soát an toàn"
+  },
+  {
+    "condition":"thay đổi giọng nói or nhận dạng bản thân khác nhau",
+    "conclusion":"Rối loạn đa nhân cách (DID)",
+    "advice":"Cần trị liệu phân ly chuyên sâu và theo dõi dài hạn"
+  },
+  {
+    "condition":"thay đổi cảm xúc theo giờ or hành vi không nhất quán",
+    "conclusion":"Rối loạn cảm xúc chu kỳ nhanh (Bipolar – Rapid Cycling)",
+    "advice":"Điều trị thuốc ổn định khí sắc và thiết lập lịch trình sinh hoạt nghiêm ngặt"
+  },
+  {
+    "condition":"không có khả năng cảm nhận niềm vui or sự hứng thú",
+    "conclusion":"Dấu hiệu anhedonia – triệu chứng nặng của trầm cảm",
+    "advice":"Cần điều trị bằng thuốc chống trầm cảm kết hợp liệu pháp tâm lý tích cực"
+  },
+  {
+    "condition":"tự xem mình là người khác giới or không hài lòng với cơ thể hiện tại",
+    "conclusion":"Dấu hiệu rối loạn nhận dạng giới (Gender Dysphoria)",
+    "advice":"Cần tiếp cận trị liệu khẳng định bản dạng và hỗ trợ chuyển tiếp giới"
+  },
+  {
+    "condition":"nghiện sử dụng chất kích thích or không thể ngừng dù có hại",
+    "conclusion":"Rối loạn nghiện chất (Substance Use Disorder)",
+    "advice":"Cần điều trị tại trung tâm cai nghiện chuyên sâu và hỗ trợ sau cai"
+  },
+  {
+    "condition":"run tay and ra mồ hôi khi nói chuyện trước người lạ",
+    "conclusion":"Dấu hiệu lo âu thực thể",
+    "advice":"Nên khám chuyên khoa để loại trừ bệnh lý nền và luyện phản xạ giao tiếp"
+  },
+  {
+    "condition":"mất năng lượng sống and không hứng thú với hoạt động yêu thích",
+    "conclusion":"Trầm cảm mức độ trung bình",
+    "advice":"Cần điều trị tâm lý kết hợp duy trì hoạt động xã hội nhẹ nhàng"
+  },
+  {
+    "condition":"có lúc rất phấn khích or năng lượng cao and lúc khác lại buồn bã kéo dài",
+    "conclusion":"Rối loạn lưỡng cực thể hỗn hợp",
+    "advice":"Cần điều trị ổn định khí sắc bằng thuốc và theo dõi lâu dài"
+  },
+  {
+    "condition":"sợ tăng cân and luôn tính toán cực đoan về lượng ăn",
+    "conclusion":"Chứng chán ăn tâm thần (Anorexia)",
+    "advice":"Cần hỗ trợ y tế kết hợp trị liệu phục hồi hình ảnh cơ thể"
+  },
+  {
+    "condition":"ăn rất nhiều or ăn giấu giếm and sau đó thấy tội lỗi",
+    "conclusion":"Rối loạn ăn uống cưỡng bức (Binge eating)",
+    "advice":"Cần điều chỉnh hành vi ăn uống và trị liệu kiểm soát cảm xúc"
+  },
+  {
+    "condition":"không quan tâm hậu quả hành vi and liên tục vi phạm nội quy",
+    "conclusion":"Dấu hiệu rối loạn hành vi chống đối",
+    "advice":"Cần trị liệu hành vi – cảm xúc và hỗ trợ quản lý hành vi kỷ luật"
+  },
+  {
+    "condition":"thường xuyên bắt nạt or tấn công bạn bè",
+    "conclusion":"Rối loạn hành vi xâm lược ở vị thành niên",
+    "advice":"Cần huấn luyện kỹ năng giải quyết xung đột và kiểm soát tức giận"
+  },
+  {
+    "condition":"trộm vặt or phá hoại tài sản công cộng",
+    "conclusion":"Dấu hiệu rối loạn hành vi vị thành niên",
+    "advice":"Cần giám sát môi trường sống và can thiệp tâm lý – pháp lý sớm"
+  },
+  {
+    "condition":"khó duy trì giao tiếp bằng mắt or tránh giao tiếp xã hội",
+    "conclusion":"Biểu hiện phổ tự kỷ (ASD mức nhẹ)",
+    "advice":"Cần trị liệu tương tác xã hội và hỗ trợ ngôn ngữ từ sớm"
+  },
+  {
+    "condition":"khó tiếp thu and phản ứng chậm trong học tập",
+    "conclusion":"Dấu hiệu rối loạn học tập chuyên biệt",
+    "advice":"Cần chẩn đoán từ chuyên viên và xây dựng chương trình hỗ trợ cá nhân"
+  },
+  {
+    "condition":"tim đập nhanh and cảm giác bị nghẹt thở khi ở nơi đông người",
+    "conclusion":"Cơn hoảng loạn – dấu hiệu lo âu cấp tính",
+    "advice":"Cần áp dụng kỹ thuật hít thở và trị liệu kiểm soát hoảng sợ"
+  },
+  {
+    "condition":"sợ mắc lỗi and luôn xin lỗi quá mức",
+    "conclusion":"Rối loạn lo âu đặc hiệu",
+    "advice":"Trị liệu nhận thức hành vi để xây dựng sự tự tin và giảm né tránh"
+  },
+  {
+    "condition":"khóc một mình thường xuyên and cảm thấy không ai hiểu mình",
+    "conclusion":"Trầm cảm nhẹ – giai đoạn đầu",
+    "advice":"Khuyến khích chia sẻ cảm xúc và duy trì thói quen tích cực"
+  },
+  {
+    "condition":"không muốn rời giường or tham gia bất kỳ hoạt động nào",
+    "conclusion":"Trầm cảm nặng – mất động lực sống",
+    "advice":"Cần điều trị thuốc và xây dựng kế hoạch phục hồi từng bước"
+  },
+  {
+    "condition":"bị ám ảnh với ký ức chiến tranh or tai nạn nghiêm trọng",
+    "conclusion":"PTSD liên quan đến sang chấn chiến đấu hoặc tai nạn",
+    "advice":"Cần trị liệu trauma-focused (EMDR, CBT) và xây dựng sự an toàn nội tâm"
+  },
+  {
+    "condition":"tránh né cuộc trò chuyện liên quan quá khứ đau buồn",
+    "conclusion":"Tránh né cảm xúc – triệu chứng PTSD tiềm ẩn",
+    "advice":"Từng bước đối diện cảm xúc trong môi trường trị liệu hỗ trợ"
+  },
+  {
+    "condition":"nói lảm nhảm or kết nối ý tưởng không rõ ràng",
+    "conclusion":"Dấu hiệu rối loạn tư duy do phân liệt",
+    "advice":"Cần chẩn đoán phân biệt và điều trị thuốc đều đặn"
+  },
+  {
+    "condition":"không nhận ra người thân and có phản ứng phòng thủ mạnh",
+    "conclusion":"Loạn thần hoang tưởng nghiêm trọng",
+    "advice":"Phải điều trị nội trú tại cơ sở tâm thần nếu nguy cơ cao"
+  },
+  {
+    "condition":"cảm thấy tội lỗi sau khi ăn and ép bản thân tập luyện cực đoan",
+    "conclusion":"Bulimia với hành vi bù trừ không lành mạnh",
+    "advice":"Trị liệu hành vi và tư vấn dinh dưỡng cần thiết"
+  },
+  {
+    "condition":"nói dối thường xuyên or thao túng người khác để đạt mục tiêu",
+    "conclusion":"Dấu hiệu rối loạn nhân cách chống đối xã hội",
+    "advice":"Trị liệu dài hạn để tăng nhận thức về hậu quả và phát triển lương tâm xã hội"
+  },
+  {
+    "condition":"khó đọc chữ or hay nhầm lẫn khi viết",
+    "conclusion":"Rối loạn học tập – khó đọc (dyslexia)",
+    "advice":"Nên kiểm tra và xây dựng chương trình học tập cá nhân hóa"
+  },
+  {
+    "condition":"lo âu kéo dài and mất ngủ thường xuyên",
+    "conclusion":"Dấu hiệu rối loạn lo âu tổng quát",
+    "advice":"Học kỹ thuật thở, thực hành thiền định và gặp chuyên gia tâm lý"
+  },
+  {
+    "condition":"hoảng loạn bất chợt or tim đập nhanh khi không rõ lý do",
+    "conclusion":"Dấu hiệu cơn hoảng loạn (panic attack)",
+    "advice":"Học cách kiểm soát hơi thở, tránh chất kích thích và tìm liệu pháp CBT"
+  },
+  {
+    "condition":"cảm xúc tê liệt or không thể cảm thấy vui buồn",
+    "conclusion":"Dấu hiệu trầm cảm sâu",
+    "advice":"Cần liệu pháp tái kết nối cảm xúc, hỗ trợ từ gia đình và chuyên gia"
+  },
+  {
+    "condition":"hay mộng du or nói chuyện trong lúc ngủ",
+    "conclusion":"Dấu hiệu rối loạn giấc ngủ do stress",
+    "advice":"Tối ưu môi trường ngủ và điều chỉnh thời gian sinh hoạt hợp lý"
+  },
+  {
+    "condition":"ự cô lập bản thân and không có hứng thú với sở thích",
+    "conclusion":"Dấu hiệu sớm của trầm cảm ẩn",
+    "advice":"Khuyến khích tham gia hoạt động xã hội nhẹ và trị liệu nghệ thuật"
+  },
+  {
+    "condition":"mất ngủ and suy nghĩ tiêu cực",
+    "conclusion":"Có dấu hiệu trầm cảm nhẹ",
+    "advice":"Khuyến khích tham gia hoạt động xã hội và thể dục nhẹ"
+  },
+  {
+    "condition":"thở gấp or chóng mặt",
+    "conclusion":"Dấu hiệu lo âu thể chất",
+    "advice":"Thực hành thở chậm và thiền để giảm căng thẳng"
+  },
+  {
+    "condition":"stress and đau đầu",
+    "conclusion":"Dấu hiệu căng thẳng tâm lý kéo dài",
+    "advice":"Cần nghỉ ngơi hợp lý và học cách kiểm soát áp lực"
+  },
+  {
+    "condition":"hồi hộp or cảm giác sợ hãi",
+    "conclusion":"Có biểu hiện rối loạn lo âu xã hội",
+    "advice":"Nên tìm liệu pháp hành vi nhận thức CBT"
+  },
+  {
+    "condition":"mơ hồ and mất định hướng",
+    "conclusion":"Biểu hiện mất định hướng cuộc sống",
+    "advice":"Viết kế hoạch cá nhân và tìm đến chuyên gia định hướng"
+  },
+  {
+    "condition":"cảm xúc dao động and khó ổn định",
+    "conclusion":"Có dấu hiệu rối loạn cảm xúc không ổn định",
+    "advice":"Ghi lại nhật ký cảm xúc và học kỹ thuật điều hòa cảm xúc"
+  },
+  {
+    "condition":"cáu gắt and mệt mỏi kéo dài",
+    "conclusion":"Khó kiểm soát cảm xúc khi chịu áp lực",
+    "advice":"Nghỉ ngơi đúng giờ và giảm bớt khối lượng công việc"
+  },
+  {
+    "condition":"sợ ra ngoài or nơi đông người",
+    "conclusion":"Chứng sợ không gian rộng (Agoraphobia)",
+    "advice":"Tập luyện dần các tình huống xã hội trong môi trường an toàn"
+  },
+  {
+    "condition":"bồn chồn and mất kiểm soát",
+    "conclusion":"Dễ kích động, cần kiểm soát cảm xúc",
+    "advice":"Tham gia lớp quản lý cảm xúc hoặc yoga trị liệu"
+  },
+  {
+    "condition":"không quan tâm vệ sinh cá nhân and sống thu mình",
+    "conclusion":"Có dấu hiệu trầm cảm nặng",
+    "advice":"Cần được theo dõi và hỗ trợ bởi người thân và chuyên gia"
+  },
+  {
+    "condition":"hay la hét and khó kiểm soát hành vi",
+    "conclusion":"Dễ bị kích thích cảm xúc",
+    "advice":"Nên học kỹ năng kiểm soát cơn giận và thư giãn cơ thể"
+  },
+  {
+    "condition":"thức khuya thường xuyên and không thấy mệt",
+    "conclusion":"Có dấu hiệu rối loạn nhịp sinh học",
+    "advice":"Cần điều chỉnh giờ giấc sinh hoạt và giảm sử dụng thiết bị"
+  },
+  {
+    "condition":"thay đổi cảm xúc nhanh and phản ứng cực đoan",
+    "conclusion":"Dấu hiệu rối loạn cảm xúc lưỡng cực",
+    "advice":"Nên theo dõi tâm trạng và tham khảo ý kiến bác sĩ chuyên khoa"
+  },
+  {
+    "condition":"thường xuyên than vãn and bi quan",
+    "conclusion":"Dấu hiệu suy nghĩ tiêu cực kéo dài",
+    "advice":"Thực hành lòng biết ơn và viết nhật ký tích cực"
+  },
+  {
+    "condition":"phản ứng chậm and thiếu biểu cảm",
+    "conclusion":"Có dấu hiệu trầm cảm cảm xúc",
+    "advice":"Cần tập thể dục, kích hoạt cảm xúc bằng hoạt động sáng tạo"
+  },
+  {
+    "condition":"hay nhìn xa xăm and mất liên hệ thực tại",
+    "conclusion":"Dấu hiệu phân ly cảm xúc",
+    "advice":"Cần tập trung vào hiện tại qua thiền, viết nhật ký chánh niệm"
+  },
+  {
+    "condition":"hay nói chuyện tiêu cực and chỉ trích bản thân",
+    "conclusion":"Dấu hiệu suy nghĩ tiêu cực tự động",
+    "advice":"Ghi lại các suy nghĩ và thay thế bằng suy nghĩ tích cực"
+  },
+  {
+    "condition":"mệt mỏi kéo dài or uể oải không lý do",
+    "conclusion":"Dấu hiệu trầm cảm thể lý",
+    "advice":"Cần khám sức khỏe tổng quát và kết hợp trị liệu tâm lý"
+  },
+  {
+    "condition":"có niềm tin sai lệch kéo dài and không thay đổi",
+    "conclusion":"Dấu hiệu rối loạn ảo tưởng (delusional disorder)",
+    "advice":"Cần trị liệu tâm thần kết hợp dùng thuốc"
+  },
+  {
+    "condition":"ăn quá nhiều khi buồn or stress",
+    "conclusion":"Dấu hiệu ăn uống cảm xúc",
+    "advice":"Ghi lại thói quen ăn uống và tìm hoạt động thay thế lành mạnh"
+  },
+  {
+    "condition":"lo lắng vô cớ and hồi hộp kéo dài",
+    "conclusion":"Dấu hiệu rối loạn lo âu tổng quát (GAD)",
+    "advice":"Tập hít thở sâu, sắp xếp công việc khoa học, trị liệu hành vi"
+  },
+  {
+    "condition":"thay đổi tâm trạng đột ngột and hưng cảm",
+    "conclusion":"Dấu hiệu rối loạn lưỡng cực (Bipolar)",
+    "advice":"Gặp bác sĩ chuyên khoa để theo dõi tâm trạng và điều trị thuốc"
+  }
+]
